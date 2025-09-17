@@ -1,0 +1,22 @@
+# 1. Ignore everything by default
+*
+
+# 2. But, re-include the specific files and folders we NEED for the build.
+#    The "!" symbol means "do not ignore".
+
+# Re-include the main Cloud Build configuration file
+!cloudbuild.yaml
+
+# Re-include the entire backend directory...
+!backend/
+# ...but then re-ignore the large folders inside it.
+backend/venv/
+backend/__pycache__/
+backend/.env
+
+# Re-include the entire frontend directory...
+!frontend/
+# ...but then re-ignore the large folders inside it.
+frontend/node_modules/
+frontend/build/
+frontend/.env

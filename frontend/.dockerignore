@@ -1,0 +1,11 @@
+# Ignore node_modules, as they will be installed inside the container
+node_modules/
+
+# Ignore local build output (if any)
+build/
+
+# Ignore environment file
+.env
+
+# Ignore Git directory
+.git/

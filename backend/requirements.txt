@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+
+# OpenAI API library
+openai
+
+# Libraries to extract text from files
+pypdf
+python-docx
